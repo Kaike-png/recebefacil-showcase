@@ -18,6 +18,21 @@
 
 ---
 
+## 📸 Telas
+
+|  |  |
+| --- | --- |
+| **Painel** — totais a receber, vencido e recebido no mês | **Cobranças** — lista com status (pendente, atrasado, pago) |
+| [![Painel](assets/screenshots/dashboard.png)](assets/screenshots/dashboard.png) | [![Cobranças](assets/screenshots/cobrancas.png)](assets/screenshots/cobrancas.png) |
+| **Clientes** | **Lembretes automáticos** |
+| [![Clientes](assets/screenshots/clientes.png)](assets/screenshots/clientes.png) | [![Lembretes](assets/screenshots/lembretes.png)](assets/screenshots/lembretes.png) |
+| **WhatsApp por provedor** (Meta / Evolution) | **Planos & assinatura** |
+| [![WhatsApp](assets/screenshots/whatsapp.png)](assets/screenshots/whatsapp.png) | [![Planos](assets/screenshots/planos.png)](assets/screenshots/planos.png) |
+| **Recebimento via Pix** | |
+| [![Configurações Pix](assets/screenshots/configuracoes-pix.png)](assets/screenshots/configuracoes-pix.png) | |
+
+---
+
 ## 🎯 O problema
 
 Autônomos e pequenos prestadores perdem dinheiro com cobranças esquecidas e ficam constrangidos de
